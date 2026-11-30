@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Explorer Register</title>
+ 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+ 
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #080d25;
+            color: #f1f3ff;
+        }
+ 
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #080d25;
+        }
+ 
+        header h1 {
+            color: #66d9f5;
+            font-size: 38px;
+            margin: 15px 0;
+        }
+ 
+        header p {
+            margin: 20px 0;
+        }
+ 
+        nav {
+            background-color: #151b3b;
+            padding: 15px;
+            text-align: center;
+        }
+ 
+        nav a {
+            color: #66d9f5;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+ 
+        nav a:hover {
+            color: #b8a0ff;
+        }
+ 
+        .container {
+            max-width: 700px;
+            margin: 25px auto;
+            padding: 30px;
+            background-color: #202a55;
+            border-radius: 10px;
+        }
+ 
+        h2 {
+            color: #66d9f5;
+            margin-top: 0;
+        }
+ 
+        .input-group {
+            margin-bottom: 20px;
+        }
+ 
+        .input-group > label {
+            display: block;
+            margin-bottom: 8px;
+            color: #66d9f5;
+            font-weight: bold;
+        }
+ 
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #394879;
+            border-radius: 5px;
+            background-color: #111936;
+            color: #f1f3ff;
+            font-size: 15px;
+        }
+ 
+        input::placeholder,
+        textarea::placeholder {
+            color: #aab4d5;
+        }
+ 
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #66d9f5;
+        }
+ 
+        .gender {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+ 
+        .gender label {
+            color: #f1f3ff;
+            margin-right: 12px;
+        }
+ 
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #66d9f5;
+        }
+ 
+        .terms {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+ 
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 5px;
+            background-color: #66d9f5;
+            color: #080d25;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+ 
+        button:hover {
+            background-color: #42b9df;
+        }
+ 
+        .login {
+            margin-top: 20px;
+            text-align: center;
+        }
+ 
+        a {
+            color: #66d9f5;
+        }
+ 
+    (max-width: 600px) {
+            .container {
+                margin: 15px;
+                padding: 20px;
+            }
+ 
+            header h1 {
+                font-size: 30px;
+            }
+        }
+        img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+    }
+    img {
+        border-radius: 10px;
+    }
+    header img {
+        border-radius: 50%;
+        border: 3px solid #7de3ff;
+    }
+    header img:hover {
+        transform: scale(1.1);
+        transition: transform 0.3s ease;
+        border-color: #5600f7;
+    }
+    </style>
+</head>
+ 
+<body>
+ 
+    <header>
+        <h1>SPACE EXPLORER</h1>
+        <p>Discover the mysteries of our amazing universe!</p>
+    </header>
+ 
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+ 
+    <div class="container">
+        <h2>Create Your Account</h2>
+ 
+        <form action="#" method="post">
+ 
+            <div class="input-group">
+                <label for="uname">Username</label>
+                <input type="text" id="unmae"
+                name="uname"
+                placeholder="Enter your username"
+                       name="text" required>
+            </div>
+ 
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                       name="password"
+                       placeholder="Create a password"
+                       minlength="8" required>
+            </div>
+ 
+            <div class="input-group">
+                <label for="confirm_password">Confirm Password</label>
+                <input type="password" id="confirm_password"
+                       name="confirm_password"
+                       placeholder="Confirm your password"
+                       minlength="8" required>
+            </div>
+ 
+            <div class="input-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob"
+                       name="dob" required>
+            </div>
+ 
+            <div class="input-group">
+                <label>Gender</label>
+                <div class="gender">
+                    <input type="radio" name="gender"
+                           value="Male" id="male" required>
+                    <label for="male">Male</label>
+ 
+                    <input type="radio" name="gender"
+                           value="Female" id="female">
+                    <label for="female">Female</label>
+ 
+                    <input type="radio" name="gender"
+                           value="Other" id="other">
+                    <label for="other">Other</label>
+                </div>
+            </div>
+ 
+            <div class="input-group">
+                <label for="planet">Favorite Planet</label>
+                <select name="planet" id="planet" required>
+                    <option value="">-- Choose a planet --</option>
+                    <option>Mercury</option>
+                    <option>Venus</option>
+                    <option>Earth</option>
+                    <option>Mars</option>
+                    <option>Jupiter</option>
+                    <option>Saturn</option>
+                    <option>Uranus</option>
+                    <option>Neptune</option>
+                </select>
+            </div>
+ 
+            <div class="input-group">
+                <label for="reason">Why do you love space?</label>
+                <textarea name="reason" id="reason" rows="3"
+                    placeholder="Tell us about your interest..."></textarea>
+            </div>
+ 
+            <div class="terms">
+                <input type="checkbox" id="terms"
+                       name="terms" required>
+                <label for="terms">
+                    I agree to the Terms and Conditions.
+                </label>
+            </div>
+ 
+            <button type="submit">Register Now</button>
+ 
+            <p class="login">
+                Already have an account?
+                <a href="login.html">Login Here</a>
+            </p>
+ 
+        </form>
+    </div>
+ 
+</body>
+</html>

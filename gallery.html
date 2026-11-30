@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Explorer | Space Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #080d25;
+            color: white;
+        }
+
+        header {
+            background-color: #080d25;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            color: #7de3ff;
+            font-size: 36px;
+            font-weight: bold;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+            'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+
+        header img {
+            border-radius: 50%;
+            border: 3px solid #7de3ff;
+        }
+
+        nav {
+            background-color: #15183b;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #9ceaff;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        h2 {
+            color: #7de3ff;
+            text-align: center;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            background-color: #1f2752;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            background-color: #292451;
+            transform: scale(1.03);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item h3 {
+            color: #c6a8ff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #080d25;
+            color: #9ceaff;
+        }
+    </style>
+
+    <link rel="icon" href="images2/logo.png.png" type="image/png">
+
+</head>
+
+<body>
+
+    <header>
+        <img src="images2/logo.png.png"
+             alt="Space Explorer Logo"
+             width="100">
+
+        <h1>SPACE EXPLORER</h1>
+        <p>Discover the mysteries of our amazing universe!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="about_us.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Space Objects Gallery</h2>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA17011/PIA17011~medium.jpg"
+                     alt="Solar System">
+                <h3>Solar System</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA18033/PIA18033~medium.jpg"
+                     alt="Earth">
+                <h3>Earth</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA00407/PIA00407~medium.jpg"
+                     alt="Mars">
+                <h3>Mars</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA22946/PIA22946~medium.jpg"
+                     alt="Jupiter">
+                <h3>Jupiter</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://gelogia.com/wp-content/uploads/2026/03/saturn-planet-rings-1080x675.jpg"
+                     alt="Saturn">
+                <h3>Saturn</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA03149/PIA03149~medium.jpg"
+                     alt="Sun">
+                <h3>The Sun</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA16695/PIA16695~medium.jpg"
+                     alt="Black Hole">
+                <h3>Black Holes</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA16884/PIA16884~medium.jpg"
+                     alt="Nebula">
+                <h3>Nebulae</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://cdn.mos.cms.futurecdn.net/SUgHWaWso8P5GXWiohDffX.jpg"
+                     alt="Pulsar">
+                <h3>Pulsars</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA12348/PIA12348~medium.jpg"
+                     alt="Galaxy">
+                <h3>Galaxies</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA00405/PIA00405~medium.jpg"
+                     alt="Moon">
+                <h3>The Moon</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images-assets.nasa.gov/image/PIA01492/PIA01492~medium.jpg"
+                     alt="Neptune">
+                <h3>Neptune</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2026 Space Explorer | Discover Beyond the Solar System</p>
+        <p>ICT Project Group 2 | Year 7</p>
+    </footer>
+
+</body>
+</html>
